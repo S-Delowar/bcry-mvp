@@ -1,0 +1,22 @@
+# Core Web & API
+fastapi
+uvicorn[standard]
+pydantic
+pydantic[email]
+pydantic-settings
+python-multipart
+
+# Database & ORM
+sqlalchemy
+asyncpg
+alembic
+greenlet
+
+# Auth & Security
+pwdlib[argon2]
+
+PyJWT
+# passlib[bcrypt]
+
+# AI Integration
+google-genai
